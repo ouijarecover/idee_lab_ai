@@ -4,6 +4,8 @@ Version 1.0 · ouijarecover & pcrecover
 
 This guide covers Windows and Android. Dutch names in bold match the controls in the app.
 
+**Choose your language on Windows or Android.** In the Dutch interface, open **Onderdelen → App → Instellingen**. Under **Interface language / Interfacetaal**, select **English**. The app remembers your choice, and Help uses the same language. In English, open **Sections → App → Settings** to switch back to Dutch.
+
 ## Getting started
 
 ### Windows
@@ -129,3 +131,4 @@ Select a language model under **Modellen** and tap **Laden**. Under **Klaar voor
 ### Android
 
 Open **Instellingen** to adjust text size and response settings. Find generated media under **Mijn bestanden**. Choose **Opslaan als** to select a save location on your device.
+
